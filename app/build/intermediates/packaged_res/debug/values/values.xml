@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="purple">#E1D7A3</color>
+    <color name="white">#ffffff</color>
+    <string name="app_name">zd3_1_Siver</string>
+    <string name="tv">МОБИЛЬНОЕ TV</string>
+</resources>

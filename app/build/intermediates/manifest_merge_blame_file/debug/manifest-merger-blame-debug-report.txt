@@ -1,0 +1,173 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.bignerdranch.android.zd3_1_siver"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-feature
+11-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:5:5-7:35
+12        android:name="android.software.leanback"
+12-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:6:9-49
+13        android:required="false" />
+13-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:7:9-33
+14    <uses-feature
+14-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:8:5-10:35
+15        android:name="android.hardware.touchscreen"
+15-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:9:9-52
+16        android:required="false" />
+16-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:10:9-33
+17
+18    <queries>
+18-->[androidx.media2:media2-session:1.2.1] C:\Users\305-7\.gradle\caches\transforms-3\9c7f6231aba8d70375608b8ba46350a9\transformed\media2-session-1.2.1\AndroidManifest.xml:24:5-34:15
+19        <intent>
+19-->[androidx.media2:media2-session:1.2.1] C:\Users\305-7\.gradle\caches\transforms-3\9c7f6231aba8d70375608b8ba46350a9\transformed\media2-session-1.2.1\AndroidManifest.xml:25:9-27:18
+20            <action android:name="android.media.browse.MediaBrowserService" />
+20-->[androidx.media2:media2-session:1.2.1] C:\Users\305-7\.gradle\caches\transforms-3\9c7f6231aba8d70375608b8ba46350a9\transformed\media2-session-1.2.1\AndroidManifest.xml:26:13-79
+20-->[androidx.media2:media2-session:1.2.1] C:\Users\305-7\.gradle\caches\transforms-3\9c7f6231aba8d70375608b8ba46350a9\transformed\media2-session-1.2.1\AndroidManifest.xml:26:21-76
+21        </intent>
+22        <intent>
+22-->[androidx.media2:media2-session:1.2.1] C:\Users\305-7\.gradle\caches\transforms-3\9c7f6231aba8d70375608b8ba46350a9\transformed\media2-session-1.2.1\AndroidManifest.xml:28:9-30:18
+23            <action android:name="androidx.media2.session.MediaSessionService" />
+23-->[androidx.media2:media2-session:1.2.1] C:\Users\305-7\.gradle\caches\transforms-3\9c7f6231aba8d70375608b8ba46350a9\transformed\media2-session-1.2.1\AndroidManifest.xml:29:13-82
+23-->[androidx.media2:media2-session:1.2.1] C:\Users\305-7\.gradle\caches\transforms-3\9c7f6231aba8d70375608b8ba46350a9\transformed\media2-session-1.2.1\AndroidManifest.xml:29:21-79
+24        </intent>
+25        <intent>
+25-->[androidx.media2:media2-session:1.2.1] C:\Users\305-7\.gradle\caches\transforms-3\9c7f6231aba8d70375608b8ba46350a9\transformed\media2-session-1.2.1\AndroidManifest.xml:31:9-33:18
+26            <action android:name="androidx.media2.session.MediaLibraryService" />
+26-->[androidx.media2:media2-session:1.2.1] C:\Users\305-7\.gradle\caches\transforms-3\9c7f6231aba8d70375608b8ba46350a9\transformed\media2-session-1.2.1\AndroidManifest.xml:32:13-82
+26-->[androidx.media2:media2-session:1.2.1] C:\Users\305-7\.gradle\caches\transforms-3\9c7f6231aba8d70375608b8ba46350a9\transformed\media2-session-1.2.1\AndroidManifest.xml:32:21-79
+27        </intent>
+28    </queries>
+29
+30    <permission
+30-->[androidx.core:core:1.13.0] C:\Users\305-7\.gradle\caches\transforms-3\0ba9d7062c3492e65bff8f6da36daf8c\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+31        android:name="com.bignerdranch.android.zd3_1_siver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+31-->[androidx.core:core:1.13.0] C:\Users\305-7\.gradle\caches\transforms-3\0ba9d7062c3492e65bff8f6da36daf8c\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+32        android:protectionLevel="signature" />
+32-->[androidx.core:core:1.13.0] C:\Users\305-7\.gradle\caches\transforms-3\0ba9d7062c3492e65bff8f6da36daf8c\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+33
+34    <uses-permission android:name="com.bignerdranch.android.zd3_1_siver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+34-->[androidx.core:core:1.13.0] C:\Users\305-7\.gradle\caches\transforms-3\0ba9d7062c3492e65bff8f6da36daf8c\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+34-->[androidx.core:core:1.13.0] C:\Users\305-7\.gradle\caches\transforms-3\0ba9d7062c3492e65bff8f6da36daf8c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+35
+36    <application
+36-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:12:5-33:19
+37        android:allowBackup="true"
+37-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:13:9-35
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.13.0] C:\Users\305-7\.gradle\caches\transforms-3\0ba9d7062c3492e65bff8f6da36daf8c\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+39        android:debuggable="true"
+40        android:extractNativeLibs="true"
+41        android:icon="@mipmap/ic_launcher"
+41-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:14:9-43
+42        android:label="@string/app_name"
+42-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:15:9-41
+43        android:supportsRtl="true"
+43-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:16:9-35
+44        android:testOnly="true"
+45        android:theme="@android:style/Theme.DeviceDefault" >
+45-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:17:9-59
+46        <activity
+46-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:18:9-32:20
+47            android:name="com.bignerdranch.android.zd3_1_siver.MainActivity"
+47-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:19:13-41
+48            android:banner="@drawable/img"
+48-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:22:13-43
+49            android:exported="true"
+49-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:20:13-36
+50            android:screenOrientation="landscape" >
+50-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:21:13-50
+51            <intent-filter>
+51-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:24:13-28:29
+52                <action android:name="android.intent.action.MAIN" />
+52-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:25:17-68
+52-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:25:25-66
+53
+54                <category android:name="android.intent.category.LAUNCHER" />
+54-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:26:17-76
+54-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:26:27-74
+55                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+55-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:27:17-85
+55-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:27:27-83
+56            </intent-filter>
+57
+58            <meta-data
+58-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:29:13-31:35
+59                android:name="android.app.lib_name"
+59-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:30:17-52
+60                android:value="" />
+60-->C:\Siver\zd3_1_Siver\app\src\main\AndroidManifest.xml:31:17-33
+61        </activity>
+62
+63        <provider
+63-->[androidx.emoji2:emoji2:1.3.0] C:\Users\305-7\.gradle\caches\transforms-3\6639f449a9fedc7767ee607649097d7e\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+64            android:name="androidx.startup.InitializationProvider"
+64-->[androidx.emoji2:emoji2:1.3.0] C:\Users\305-7\.gradle\caches\transforms-3\6639f449a9fedc7767ee607649097d7e\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+65            android:authorities="com.bignerdranch.android.zd3_1_siver.androidx-startup"
+65-->[androidx.emoji2:emoji2:1.3.0] C:\Users\305-7\.gradle\caches\transforms-3\6639f449a9fedc7767ee607649097d7e\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+66            android:exported="false" >
+66-->[androidx.emoji2:emoji2:1.3.0] C:\Users\305-7\.gradle\caches\transforms-3\6639f449a9fedc7767ee607649097d7e\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+67            <meta-data
+67-->[androidx.emoji2:emoji2:1.3.0] C:\Users\305-7\.gradle\caches\transforms-3\6639f449a9fedc7767ee607649097d7e\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+68                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+68-->[androidx.emoji2:emoji2:1.3.0] C:\Users\305-7\.gradle\caches\transforms-3\6639f449a9fedc7767ee607649097d7e\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+69                android:value="androidx.startup" />
+69-->[androidx.emoji2:emoji2:1.3.0] C:\Users\305-7\.gradle\caches\transforms-3\6639f449a9fedc7767ee607649097d7e\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+70            <meta-data
+70-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\305-7\.gradle\caches\transforms-3\4b21525eb9800ed273db77beb7cd9267\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+71-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\305-7\.gradle\caches\transforms-3\4b21525eb9800ed273db77beb7cd9267\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+72                android:value="androidx.startup" />
+72-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\305-7\.gradle\caches\transforms-3\4b21525eb9800ed273db77beb7cd9267\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+73            <meta-data
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+75                android:value="androidx.startup" />
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+76        </provider>
+77
+78        <receiver
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+79            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+80            android:directBootAware="false"
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+81            android:enabled="true"
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+82            android:exported="true"
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+83            android:permission="android.permission.DUMP" >
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+85                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+86            </intent-filter>
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+88                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+89            </intent-filter>
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+91                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+94                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\305-7\.gradle\caches\transforms-3\c3827b446837c0514a3d4a09c3e2bc02\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+95            </intent-filter>
+96        </receiver>
+97    </application>
+98
+99</manifest>

@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple
+color white
+drawable img
+id imageView
+id txt
+layout activity_main
+mipmap ic_launcher
+string app_name
+string tv
